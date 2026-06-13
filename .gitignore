@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# React Native
+.DS_Store
+*.log
+.idea/
+android/.gradle/
+android/app/build/
+ios/build/
+*.apk
+*.ipa
+
+# Environment
+.env
+.env.local
+
+# Metro
+metro-error.log
+
+# Temp files
+tmp/
+temp/
